@@ -1,0 +1,13 @@
+# MATLAB
+*.asv
+slprj/
+*.mex*
+
+# Provided / generated audio
+ResearcherA.wav
+ResearcherB.wav
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
